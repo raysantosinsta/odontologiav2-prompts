@@ -1253,6 +1253,31 @@ code {
   padding: 14px 16px;
 }
 
+.cv-ws-unlock-bar {
+  background: var(--ink);
+  color: var(--white);
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.cv-ws-unlock-bar strong {
+  color: var(--accent);
+}
+
+.cv-offer-cover {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  border: 1px solid var(--dark-border);
+  display: block;
+}
+
 /* ==========================================================================
    7. DARK MARQUEE (CFO COMPLIANCE)
    ========================================================================== */
